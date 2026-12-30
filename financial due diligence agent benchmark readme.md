@@ -1,4 +1,8 @@
 # Financial Due Diligence Agent Benchmark
+## Related Projects
+- RevenueRescue AI (GitHub): https://github.com/shehryarzia61-collab/revenuerescue
+- RevenueRescue AI (Live Demo): https://revenuerescue-ai-seven.vercel.app
+
 
 ![Status](https://img.shields.io/badge/status-early%20design%20draft-blue)
 ![Models Tested](https://img.shields.io/badge/models%20tested-none%20yet-lightgrey)
